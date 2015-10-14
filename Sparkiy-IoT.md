@@ -27,7 +27,7 @@ Some things that you could do with Sparkiy IoT would include, but not limit:
 
 ## What IoT devices are supported?
 
-We are currently working on support for **Raspberry Pi 2** which has shown as most used Windows 10 IoT enabled low cost device.
+We are currently working on Sparkiy Iot for **Raspberry Pi 2** which has been shown as the most used Windows 10 IoT enabled low cost device.
 
 
 
